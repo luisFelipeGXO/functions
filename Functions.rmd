@@ -1,0 +1,46 @@
+---
+Data Science training
+Functions
+---
+Head and Tail
+```{r}
+esoph
+#Show the first 6 lines
+head(esoph)
+#Show the last 6 lines
+tail(esoph)
+#You can define how many lines do you want
+head(esoph,10)
+```
+Dimensions
+```{r}
+#Return the number of lines and columns
+dim(esoph)
+#Return the number of lines
+dim(esoph) [1]
+#Return the number of columns
+dim(esoph) [2]
+```
+Lenght
+```{r}
+#Bidimensional object size
+length(islands)
+```
+Name of the columns
+```{r}
+colnames(esoph)
+```
+Name of the lines
+```{r}
+rownames(esoph)
+```
+Summary
+```{r}
+summary(esoph)
+```
+Chose file
+```{r}
+X = file.choose()
+X
+```
+
